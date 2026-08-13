@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-:root { --cream:#faf5ed; --ink:#3f3a36; --muted:#817872; --rose:#dcaeaa; --rose-dark:#a96f6c; --lavender:#ded7ea; --sage:#ccd8c4; --peach:#f2d3bd; --paper:#fffdf9; }
+:root { --cream:#faf5ed; --ink:#3f3a36; --muted:#817872; --rose:#dcaeaa; --rose-dark:#a96f6c; --lavender:#ded7ea; --sage:#ccd8c4; --peach:#f2d3bd; --paper:#fffdf9; --font-sans:"Avenir Next",Avenir,"Segoe UI",sans-serif; --font-serif:Iowan Old Style,"Palatino Linotype",Palatino,Georgia,serif; }
 * { box-sizing: border-box; }
 html { background: var(--cream); }
 body { margin:0; background:var(--cream); color:var(--ink); font-family:var(--font-sans), sans-serif; }
